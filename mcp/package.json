@@ -1,0 +1,59 @@
+{
+  "name": "@railhaus/mcp",
+  "version": "0.1.0",
+  "description": "Railhaus MCP server for AI agents, over stdio on your computer: served chains, endpoint addresses, live status, head blocks and read-only JSON-RPC calls on a named chain. Never signs or sends.",
+  "keywords": [
+    "railhaus",
+    "mcp",
+    "model-context-protocol",
+    "mcp-server",
+    "ai-agents",
+    "rpc",
+    "json-rpc",
+    "evm",
+    "ethereum",
+    "base"
+  ],
+  "homepage": "https://docs.railhaus.xyz/mcp/",
+  "bugs": {
+    "url": "https://github.com/railhaus/railhaus-sdk/issues"
+  },
+  "license": "MIT",
+  "author": "Gully Labs <team@gullylabs.xyz> (https://gullylabs.xyz)",
+  "type": "module",
+  "bin": {
+    "railhaus-mcp": "dist/cli.js"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "node --test test/*.test.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "@railhaus/sdk": "0.1.0",
+    "zod": "4.6.7"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/railhaus/railhaus-sdk.git",
+    "directory": "mcp"
+  }
+}

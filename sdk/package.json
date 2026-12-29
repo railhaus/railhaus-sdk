@@ -1,0 +1,83 @@
+{
+  "name": "@railhaus/sdk",
+  "version": "0.1.0",
+  "description": "Railhaus: JSON-RPC for Ethereum, Base, BNB Chain, Arbitrum, Robinhood Chain, Anubis and Kinetiq Elysium. Typed endpoints, a viem transport, an ethers URL and read-only account calls. No dependencies.",
+  "keywords": [
+    "railhaus",
+    "rpc",
+    "json-rpc",
+    "evm",
+    "ethereum",
+    "base",
+    "bnb",
+    "arbitrum",
+    "robinhood-chain",
+    "anubis",
+    "elysium",
+    "viem",
+    "ethers",
+    "web3",
+    "sdk",
+    "typescript"
+  ],
+  "homepage": "https://docs.railhaus.xyz/sdk/",
+  "bugs": {
+    "url": "https://github.com/railhaus/railhaus-sdk/issues"
+  },
+  "license": "MIT",
+  "author": "Gully Labs <team@gullylabs.xyz> (https://gullylabs.xyz)",
+  "type": "module",
+  "sideEffects": false,
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.cts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      },
+      "require": {
+        "types": "./dist/index.d.cts",
+        "default": "./dist/index.cjs"
+      }
+    },
+    "./viem": {
+      "import": {
+        "types": "./dist/viem.d.ts",
+        "default": "./dist/viem.js"
+      },
+      "require": {
+        "types": "./dist/viem.d.cts",
+        "default": "./dist/viem.cjs"
+      }
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsup --format esm,cjs --dts --clean --splitting --target es2022 src/index.ts src/viem.ts",
+    "test": "node --test test/*.test.mjs"
+  },
+  "peerDependencies": {
+    "viem": "^2.0.0"
+  },
+  "peerDependenciesMeta": {
+    "viem": {
+      "optional": true
+    }
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/railhaus/railhaus-sdk.git",
+    "directory": "sdk"
+  }
+}

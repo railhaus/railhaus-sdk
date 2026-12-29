@@ -1,0 +1,21 @@
+{
+  "name": "railhaus-packages",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "workspaces": [
+    "sdk",
+    "mcp",
+    "cli"
+  ],
+  "scripts": {
+    "build": "npm run build -w @railhaus/sdk && npm run build -w @railhaus/mcp && npm run build -w railhaus",
+    "test": "npm test --workspaces"
+  },
+  "devDependencies": {
+    "@types/node": "22.20.7",
+    "tsup": "8.5.1",
+    "typescript": "5.9.3",
+    "viem": "2.58.15"
+  }
+}

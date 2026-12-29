@@ -1,0 +1,59 @@
+{
+  "name": "railhaus",
+  "version": "0.1.0",
+  "description": "railhaus: the Railhaus command line. List served chains, print an endpoint address, read live status, send a JSON-RPC call to a named chain, read your limits and usage. Never prints a key.",
+  "keywords": [
+    "railhaus",
+    "rpc",
+    "json-rpc",
+    "evm",
+    "ethereum",
+    "base",
+    "bnb",
+    "arbitrum",
+    "cli",
+    "terminal",
+    "command-line",
+    "web3"
+  ],
+  "homepage": "https://docs.railhaus.xyz/cli/",
+  "bugs": {
+    "url": "https://github.com/railhaus/railhaus-sdk/issues"
+  },
+  "license": "MIT",
+  "author": "Gully Labs <team@gullylabs.xyz> (https://gullylabs.xyz)",
+  "type": "module",
+  "bin": {
+    "railhaus": "dist/cli.js"
+  },
+  "main": "./dist/main.js",
+  "types": "./dist/main.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/main.d.ts",
+      "default": "./dist/main.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "node --test test/*.test.mjs"
+  },
+  "dependencies": {
+    "@railhaus/sdk": "0.1.0"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/railhaus/railhaus-sdk.git",
+    "directory": "cli"
+  }
+}
