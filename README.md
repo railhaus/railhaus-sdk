@@ -10,7 +10,7 @@
 
 Each folder has its own README with a first example, and a CHANGELOG. The code here can be one version ahead of npm.
 
-**Not on npm yet.** Until then, build from this repository: `npm ci && npm run build`.
+The first npm release is 0.1.0. If npm does not find a package yet, build from this repository: `npm ci && npm run build`.
 
 MIT licence.
 

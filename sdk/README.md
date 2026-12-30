@@ -9,8 +9,6 @@
 
 ## Install
 
-> Not on npm yet, so the npm lines below do not work today. Build it from this repository: `npm ci && npm run build`.
-
 ```sh
 npm i @railhaus/sdk
 ```
